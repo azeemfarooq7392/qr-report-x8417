@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="60">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Auto Report</title><style>
+*{box-sizing:border-box}body{font-family:Arial;background:#eef0f7;
+margin:0;color:#1a2340}
+header{background:#27357a;color:#fff;padding:18px 22px;
+display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+header h1{margin:0;font-size:26px}header p{margin:3px 0 0;color:#c6cff5}
+.by{font-weight:bold;font-size:14px;text-align:right;white-space:nowrap;
+padding-top:6px}
+main{padding:18px;max-width:1100px;margin:auto}
+.search{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.search label{background:#fff;border:1px solid #d5d9ea;border-radius:8px;
+padding:10px 14px;font-weight:bold;font-size:14px}
+.search input{border:0;outline:0;width:100%;margin-top:5px;
+font-size:14px;color:#555}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{background:#fff;border-radius:8px;padding:14px 16px;
+border-left:5px solid #5b3df0;box-shadow:0 1px 3px #0001}
+.card span{font-size:14px;font-weight:bold}
+.card b{display:block;font-size:30px;margin-top:4px}
+.c2{border-color:#8b2fc9}.c3{border-color:#1f7aa8}
+.c4{border-color:#159947}.c5{border-color:#e85d1f}.c6{border-color:#d81b74}
+h2{margin:22px 0 10px}
+.wrap{overflow-x:auto;background:#fff;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:#27357a;color:#fff;padding:11px;text-align:left}
+td{padding:10px;border-bottom:1px solid #e3e6f2}
+.note{color:#555;font-size:13px}
+</style><meta http-equiv="refresh" content="60"></head><body>
+<header><div><h1>AI Auto Report</h1>
+<p>Stitching Scan Summary | 19-Dec-2026 | Last Updated: 10:48 AM</p></div>
+<div class="by">Designed by Azeem Farooq</div></header>
+<main>
+<div class="search">
+<label>Line Search<input id="sLine" placeholder="e.g. SL-1" oninput="flt()"></label>
+<label>OB Search<input id="sOB" placeholder="e.g. 16959" oninput="flt()"></label>
+<label>Style Search<input id="sStyle" placeholder="Style likhen" oninput="flt()"></label>
+<label>Cut Search<input id="sCut" placeholder="Line + Cut" oninput="flt()"></label>
+</div>
+<div class="cards">
+<div class="card c1"><span>Total Lines</span><b id="kLines">4</b></div>
+<div class="card c2"><span>Total Styles</span><b id="kStyles">4</b></div>
+<div class="card c3"><span>Total Qty</span><b id="kQty">26,423</b></div>
+<div class="card c4"><span>Total Stitching Scan</span><b id="kScan">4,595</b></div>
+<div class="card c5"><span>Total Scan Balance</span><b id="kBal">21,828</b></div>
+<div class="card c6"><span>Average / Hour</span><b id="kAvg">144</b></div>
+</div>
+<h2>Line Wise Summary</h2>
+<div class="wrap"><table>
+<tr><th>Line</th><th>OB</th><th>Style</th><th>Cut</th><th>Cut Qty</th>
+<th>Scan</th><th>Balance</th><th>Avg/Hr</th></tr>
+<tr data-line="SL-2" data-ob="16959/59.1" data-style="SS27- SKORT WHITE" data-cut="CUT-3" data-qty="875" data-scan="13"><td>SL-2</td><td>16959/59.1</td><td>SS27- SKORT WHITE</td><td>CUT-3</td><td>875</td><td>13</td><td>862</td><td>2</td></tr><tr data-line="SL-2" data-ob="16959/59.1" data-style="SS27- SKORT WHITE" data-cut="CUT-4" data-qty="330" data-scan="6"><td>SL-2</td><td>16959/59.1</td><td>SS27- SKORT WHITE</td><td>CUT-4</td><td>330</td><td>6</td><td>324</td><td>1</td></tr><tr data-line="SL-2" data-ob="16959/58.1" data-style="SS27- SKORT WHITE" data-cut="CUT-6" data-qty="704" data-scan="6"><td>SL-2</td><td>16959/58.1</td><td>SS27- SKORT WHITE</td><td>CUT-6</td><td>704</td><td>6</td><td>698</td><td>1</td></tr><tr data-line="SL-2" data-ob="16959/67.1" data-style="SS27- SKORT WHITE" data-cut="CUT-6" data-qty="106" data-scan="1"><td>SL-2</td><td>16959/67.1</td><td>SS27- SKORT WHITE</td><td>CUT-6</td><td>106</td><td>1</td><td>105</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/66.1" data-style="SS27- SKORT WHITE" data-cut="CUT-7" data-qty="353" data-scan="5"><td>SL-2</td><td>16959/66.1</td><td>SS27- SKORT WHITE</td><td>CUT-7</td><td>353</td><td>5</td><td>348</td><td>1</td></tr><tr data-line="SL-2" data-ob="16959/58.1" data-style="SS27- SKORT WHITE" data-cut="CUT-7" data-qty="122" data-scan="2"><td>SL-2</td><td>16959/58.1</td><td>SS27- SKORT WHITE</td><td>CUT-7</td><td>122</td><td>2</td><td>120</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/60.1" data-style="SS27- SKORT WHITE" data-cut="CUT-7" data-qty="91" data-scan="2"><td>SL-2</td><td>16959/60.1</td><td>SS27- SKORT WHITE</td><td>CUT-7</td><td>91</td><td>2</td><td>89</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/67.1" data-style="SS27- SKORT WHITE" data-cut="CUT-7" data-qty="53" data-scan="1"><td>SL-2</td><td>16959/67.1</td><td>SS27- SKORT WHITE</td><td>CUT-7</td><td>53</td><td>1</td><td>52</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/58.1" data-style="SS27- SKORT WHITE" data-cut="CUT-8" data-qty="448" data-scan="4"><td>SL-2</td><td>16959/58.1</td><td>SS27- SKORT WHITE</td><td>CUT-8</td><td>448</td><td>4</td><td>444</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/67.1" data-style="SS27- SKORT WHITE" data-cut="CUT-8" data-qty="162" data-scan="4"><td>SL-2</td><td>16959/67.1</td><td>SS27- SKORT WHITE</td><td>CUT-8</td><td>162</td><td>4</td><td>158</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/66.1" data-style="SS27- SKORT WHITE" data-cut="CUT-8" data-qty="453" data-scan="4"><td>SL-2</td><td>16959/66.1</td><td>SS27- SKORT WHITE</td><td>CUT-8</td><td>453</td><td>4</td><td>449</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/66.1" data-style="SS27- SKORT WHITE" data-cut="CUT-9" data-qty="589" data-scan="1"><td>SL-2</td><td>16959/66.1</td><td>SS27- SKORT WHITE</td><td>CUT-9</td><td>589</td><td>1</td><td>588</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/66.1" data-style="SS27- SKORT WHITE" data-cut="CUT-10" data-qty="62" data-scan="11"><td>SL-2</td><td>16959/66.1</td><td>SS27- SKORT WHITE</td><td>CUT-10</td><td>62</td><td>11</td><td>51</td><td>1</td></tr><tr data-line="SL-2" data-ob="16959/66.1" data-style="SS27- SKORT WHITE" data-cut="CUT-11" data-qty="117" data-scan="4"><td>SL-2</td><td>16959/66.1</td><td>SS27- SKORT WHITE</td><td>CUT-11</td><td>117</td><td>4</td><td>113</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/66.1" data-style="SS27- SKORT WHITE" data-cut="CUT-12" data-qty="56" data-scan="3"><td>SL-2</td><td>16959/66.1</td><td>SS27- SKORT WHITE</td><td>CUT-12</td><td>56</td><td>3</td><td>53</td><td>0</td></tr><tr data-line="SL-2" data-ob="16959/61.1" data-style="SS27- SKORT WHITE" data-cut="CUT-50" data-qty="965" data-scan="545"><td>SL-2</td><td>16959/61.1</td><td>SS27- SKORT WHITE</td><td>CUT-50</td><td>965</td><td>545</td><td>420</td><td>68</td></tr><tr data-line="SL-2" data-ob="16959/62.1" data-style="SS27- SKORT WHITE" data-cut="CUT-50" data-qty="55" data-scan="34"><td>SL-2</td><td>16959/62.1</td><td>SS27- SKORT WHITE</td><td>CUT-50</td><td>55</td><td>34</td><td>21</td><td>4</td></tr><tr data-line="SL-2" data-ob="16959/61.1" data-style="SS27- SKORT WHITE" data-cut="CUT-51" data-qty="1566" data-scan="102"><td>SL-2</td><td>16959/61.1</td><td>SS27- SKORT WHITE</td><td>CUT-51</td><td>1,566</td><td>102</td><td>1,464</td><td>13</td></tr><tr data-line="SL-2" data-ob="16959/61.1" data-style="SS27- SKORT WHITE" data-cut="CUT-52" data-qty="1267" data-scan="790"><td>SL-2</td><td>16959/61.1</td><td>SS27- SKORT WHITE</td><td>CUT-52</td><td>1,267</td><td>790</td><td>477</td><td>99</td></tr><tr data-line="SL-2" data-ob="16959/63.1" data-style="SS27- SKORT WHITE" data-cut="CUT-52" data-qty="29" data-scan="20"><td>SL-2</td><td>16959/63.1</td><td>SS27- SKORT WHITE</td><td>CUT-52</td><td>29</td><td>20</td><td>9</td><td>2</td></tr><tr data-line="SL-2" data-ob="16959/62.1" data-style="SS27- SKORT WHITE" data-cut="CUT-52" data-qty="98" data-scan="17"><td>SL-2</td><td>16959/62.1</td><td>SS27- SKORT WHITE</td><td>CUT-52</td><td>98</td><td>17</td><td>81</td><td>2</td></tr><tr data-line="SL-2" data-ob="16959/61.1" data-style="SS27- SKORT WHITE" data-cut="CUT-53" data-qty="1305" data-scan="499"><td>SL-2</td><td>16959/61.1</td><td>SS27- SKORT WHITE</td><td>CUT-53</td><td>1,305</td><td>499</td><td>806</td><td>62</td></tr><tr data-line="SL-2" data-ob="16959/64.1" data-style="SS27- SKORT WHITE" data-cut="CUT-53" data-qty="155" data-scan="3"><td>SL-2</td><td>16959/64.1</td><td>SS27- SKORT WHITE</td><td>CUT-53</td><td>155</td><td>3</td><td>152</td><td>0</td></tr><tr data-line="SL-2" data-ob="17086/41.1" data-style="4824-211-426" data-cut="CUT-53" data-qty="209" data-scan="1"><td>SL-2</td><td>17086/41.1</td><td>4824-211-426</td><td>CUT-53</td><td>209</td><td>1</td><td>208</td><td>0</td></tr><tr data-line="SL-3" data-ob="17060/12.1" data-style="D94969 915870 (SU&#x27;27)" data-cut="CUT-51" data-qty="1" data-scan="1"><td>SL-3</td><td>17060/12.1</td><td>D94969 915870 (SU&#x27;27)</td><td>CUT-51</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-15" data-qty="974" data-scan="4"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-15</td><td>974</td><td>4</td><td>970</td><td>0</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-16" data-qty="995" data-scan="5"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-16</td><td>995</td><td>5</td><td>990</td><td>1</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-18" data-qty="931" data-scan="11"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-18</td><td>931</td><td>11</td><td>920</td><td>1</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-19" data-qty="1043" data-scan="42"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-19</td><td>1,043</td><td>42</td><td>1,001</td><td>5</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-20" data-qty="941" data-scan="32"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-20</td><td>941</td><td>32</td><td>909</td><td>4</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-21" data-qty="721" data-scan="39"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-21</td><td>721</td><td>39</td><td>682</td><td>5</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-22" data-qty="924" data-scan="50"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-22</td><td>924</td><td>50</td><td>874</td><td>6</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-23" data-qty="984" data-scan="80"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-23</td><td>984</td><td>80</td><td>904</td><td>10</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-28" data-qty="1064" data-scan="64"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-28</td><td>1,064</td><td>64</td><td>1,000</td><td>8</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-31" data-qty="589" data-scan="52"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-31</td><td>589</td><td>52</td><td>537</td><td>6</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-32" data-qty="973" data-scan="237"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-32</td><td>973</td><td>237</td><td>736</td><td>30</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-34" data-qty="949" data-scan="363"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-34</td><td>949</td><td>363</td><td>586</td><td>45</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-35" data-qty="577" data-scan="203"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-35</td><td>577</td><td>203</td><td>374</td><td>25</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-37" data-qty="882" data-scan="488"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-37</td><td>882</td><td>488</td><td>394</td><td>61</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-38" data-qty="548" data-scan="190"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-38</td><td>548</td><td>190</td><td>358</td><td>24</td></tr><tr data-line="SL-5" data-ob="17086/65.1" data-style="4824-211-426" data-cut="CUT-39" data-qty="756" data-scan="313"><td>SL-5</td><td>17086/65.1</td><td>4824-211-426</td><td>CUT-39</td><td>756</td><td>313</td><td>443</td><td>39</td></tr><tr data-line="SL-5" data-ob="17086/41.1" data-style="4824-211-426" data-cut="CUT-52" data-qty="698" data-scan="74"><td>SL-5</td><td>17086/41.1</td><td>4824-211-426</td><td>CUT-52</td><td>698</td><td>74</td><td>624</td><td>9</td></tr><tr data-line="SL-5" data-ob="16959/62.1" data-style="SS27- SKORT WHITE" data-cut="CUT-53" data-qty="703" data-scan="1"><td>SL-5</td><td>16959/62.1</td><td>SS27- SKORT WHITE</td><td>CUT-53</td><td>703</td><td>1</td><td>702</td><td>0</td></tr><tr data-line="SL-6" data-ob="16746/39.1" data-style="SS27- CONTEMP-90&#x27;S STRAIGHT LEG BLUE" data-cut="CUT-50" data-qty="327" data-scan="129"><td>SL-6</td><td>16746/39.1</td><td>SS27- CONTEMP-90&#x27;S STRAIGHT LEG BLUE</td><td>CUT-50</td><td>327</td><td>129</td><td>198</td><td>16</td></tr><tr data-line="SL-6" data-ob="16746/39.1" data-style="SS27- CONTEMP-90&#x27;S STRAIGHT LEG BLUE" data-cut="CUT-51" data-qty="272" data-scan="64"><td>SL-6</td><td>16746/39.1</td><td>SS27- CONTEMP-90&#x27;S STRAIGHT LEG BLUE</td><td>CUT-51</td><td>272</td><td>64</td><td>208</td><td>8</td></tr><tr data-line="SL-6" data-ob="16746/39.1" data-style="SS27- CONTEMP-90&#x27;S STRAIGHT LEG BLUE" data-cut="CUT-52" data-qty="401" data-scan="75"><td>SL-6</td><td>16746/39.1</td><td>SS27- CONTEMP-90&#x27;S STRAIGHT LEG BLUE</td><td>CUT-52</td><td>401</td><td>75</td><td>326</td><td>9</td></tr>
+</table></div>
+<p class="note">Search karne par cards aur summary dono badlenge.
+Scan 0 wale pending rows: 52</p>
+</main>
+<script>
+function flt(){
+ var q=function(id){return document.getElementById(id).value.toLowerCase()};
+ var a=q('sLine'),b=q('sOB'),c=q('sStyle'),d=q('sCut');
+ var rows=document.querySelectorAll('tr[data-line]');
+ var qty=0,scan=0,lines=new Set(),styles=new Set();
+ rows.forEach(function(r){
+  var ok=r.dataset.line.toLowerCase().includes(a)
+   &&r.dataset.ob.toLowerCase().includes(b)
+   &&r.dataset.style.toLowerCase().includes(c)
+   &&(r.dataset.line+' '+r.dataset.cut).toLowerCase().includes(d);
+  r.style.display=ok?'':'none';
+  if(ok){qty+=+r.dataset.qty;scan+=+r.dataset.scan;
+   lines.add(r.dataset.line);styles.add(r.dataset.style);}
+ });
+ var fmt=function(n){return n.toLocaleString('en-US')};
+ document.getElementById('kLines').textContent=lines.size;
+ document.getElementById('kStyles').textContent=styles.size;
+ document.getElementById('kQty').textContent=fmt(qty);
+ document.getElementById('kScan').textContent=fmt(scan);
+ document.getElementById('kBal').textContent=fmt(qty-scan);
+ document.getElementById('kAvg').textContent=
+  lines.size?Math.round(scan/(lines.size*8)):0;
+}
+</script></body></html>
